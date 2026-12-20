@@ -1,5 +1,5 @@
 /* اهدِ قلبي — service worker (يتولّد وقت البناء) */
-var VERSION = '001226e795';
+var VERSION = '2abf05f1fa';
 var CACHE = 'ehdini-' + VERSION;
 var PRECACHE = ["./assets/Amiri-Bold-arabic-OBKC6A47.woff2", "./assets/Amiri-Regular-arabic-ETUA542I.woff2", "./assets/Cairo-arabic-PWNICP73.woff2", "./assets/Cairo-latin-KQSTBPVI.woff2", "./assets/ScheherazadeNew-Regular-EF4ZOJ7L.ttf", "./assets/adhan-cc0-D3ZDIXVM.mp3", "./icons/apple-touch-icon.png", "./icons/favicon-16.png", "./icons/favicon-32.png", "./icons/favicon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon.svg", "./icons/maskable-192.png", "./icons/maskable-512.png", "./index.html", "./main.css", "./main.js", "./manifest.webmanifest"];
 
@@ -54,4 +54,28 @@ self.addEventListener('fetch', function (e) {
       return fetch(req).then(function (res) { return put(req, res); });
     })
   );
+});
+
+/* إشعارات السيرفر (push) — بتوصل والتطبيق مقفول */
+self.addEventListener('push', function (e) {
+  var d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { d = {}; }
+  var title = d.title || 'اهدِ قلبي';
+  var body = d.body || '';
+  e.waitUntil(self.registration.showNotification(title, {
+    body: body,
+    icon: './icons/icon-192.png',
+    badge: './icons/icon-192.png',
+    tag: d.tag || 'prayer',
+    dir: 'rtl',
+    lang: 'ar'
+  }));
+});
+
+self.addEventListener('notificationclick', function (e) {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(function (list) {
+    for (var i = 0; i < list.length; i++) { if ('focus' in list[i]) return list[i].focus(); }
+    if (self.clients.openWindow) return self.clients.openWindow('./');
+  }));
 });
