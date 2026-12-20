@@ -1,0 +1,42 @@
+{
+  "id": "/ehdini/",
+  "name": "اهدِ قلبي",
+  "short_name": "اهدِ قلبي",
+  "description": "مواقيت الصلاة، المصحف الشريف، الأذكار والأدعية في تطبيق واحد.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/ehdini/",
+  "scope": "/ehdini/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#F2E7D2",
+  "theme_color": "#0E3B2E",
+  "categories": ["lifestyle", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/ehdini/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/ehdini/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/ehdini/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/ehdini/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "المصحف",
+      "short_name": "المصحف",
+      "url": "/ehdini/#quran",
+      "icons": [{ "src": "/ehdini/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "القبلة",
+      "short_name": "القبلة",
+      "url": "/ehdini/#qibla",
+      "icons": [{ "src": "/ehdini/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "الأذكار",
+      "short_name": "الأذكار",
+      "url": "/ehdini/#adhkar",
+      "icons": [{ "src": "/ehdini/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
