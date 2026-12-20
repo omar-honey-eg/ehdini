@@ -1,5 +1,5 @@
 /* اهدِ قلبي — service worker (يتولّد وقت البناء) */
-var VERSION = 'dbbee5139a';
+var VERSION = '14fb9334a3';
 var CACHE = 'ehdini-' + VERSION;
 var PRECACHE = ["./assets/Amiri-Bold-arabic-OBKC6A47.woff2", "./assets/Amiri-Regular-arabic-ETUA542I.woff2", "./assets/Cairo-arabic-PWNICP73.woff2", "./assets/Cairo-latin-KQSTBPVI.woff2", "./assets/ScheherazadeNew-Regular-EF4ZOJ7L.ttf", "./assets/adhan-cc0-D3ZDIXVM.mp3", "./icons/apple-touch-icon.png", "./icons/favicon-16.png", "./icons/favicon-32.png", "./icons/favicon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon.svg", "./icons/maskable-192.png", "./icons/maskable-512.png", "./index.html", "./main.css", "./main.js", "./manifest.webmanifest"];
 
