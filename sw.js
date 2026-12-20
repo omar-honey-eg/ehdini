@@ -1,7 +1,7 @@
 /* اهدِ قلبي — service worker (يتولّد وقت البناء) */
-var VERSION = '29c7022f20';
+var VERSION = '3380febdde';
 var CACHE = 'ehdini-' + VERSION;
-var PRECACHE = ["./assets/Amiri-Bold-arabic-OBKC6A47.woff2", "./assets/Amiri-Regular-arabic-ETUA542I.woff2", "./assets/ArefRuqaa-Bold-arabic-BR2OBQWI.woff2", "./assets/Cairo-arabic-PWNICP73.woff2", "./assets/Cairo-latin-KQSTBPVI.woff2", "./assets/ReemKufi-Bold-arabic-6Q3QYJ2V.woff2", "./assets/ScheherazadeNew-Regular-EF4ZOJ7L.ttf", "./icons/apple-touch-icon.png", "./icons/favicon-16.png", "./icons/favicon-32.png", "./icons/favicon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon.svg", "./icons/maskable-192.png", "./icons/maskable-512.png", "./index.html", "./main.css", "./main.js", "./manifest.webmanifest", "./tajweed.json"];
+var PRECACHE = ["./assets/Amiri-Bold-arabic-OBKC6A47.woff2", "./assets/Amiri-Regular-arabic-ETUA542I.woff2", "./assets/ArefRuqaa-Bold-arabic-BR2OBQWI.woff2", "./assets/Cairo-arabic-PWNICP73.woff2", "./assets/Cairo-latin-KQSTBPVI.woff2", "./assets/ReemKufi-Bold-arabic-6Q3QYJ2V.woff2", "./assets/ScheherazadeNew-Regular-EF4ZOJ7L.ttf", "./icons/apple-touch-icon.png", "./icons/favicon-16.png", "./icons/favicon-32.png", "./icons/favicon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon.svg", "./icons/maskable-192.png", "./icons/maskable-512.png", "./index.html", "./main.css", "./main.js", "./manifest.webmanifest", "./privacy.html", "./tajweed.json"];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
