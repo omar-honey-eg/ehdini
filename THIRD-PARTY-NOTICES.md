@@ -673,6 +673,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ---
 
-## 4) بيانات عامة
+## 4) تسجيل الأذان — Adhan audio
+
+- المكوّن: ملف صوت الأذان `assets/adhan-cc0-D3ZDIXVM.mp3`
+- العمل: "Beautiful adhan" — Adam-synagda، Wikimedia Commons
+- الترخيص: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0/
+- المصدر: https://en.wikipedia.org/wiki/File:Beautiful_adhan.ogg
+- التعديل: اتحوّل من OGG إلى MP3 48k mono؛ محتوى الصوت زي ما هو.
+
+```
+"Beautiful adhan" — Adam-synagda, Wikimedia Commons, CC0 1.0 (public domain dedication).
+Source: https://en.wikipedia.org/wiki/File:Beautiful_adhan.ogg
+Converted OGG → MP3 48k mono; audio content unchanged.
+```
+
+---
+
+## 5) بيانات عامة
 
 - أسماء السور وترتيبها وأرقام الآيات: بيانات عامة غير قابلة للحماية بحقوق نشر.
