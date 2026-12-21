@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>تثبيت «اهدِ قلبي» على شاشتك</title>
+<meta name="theme-color" content="#0E3B2E" />
+<style>
+  :root{--green:#0E3B2E;--green2:#175342;--gold:#C0A062;--sand:#F2E7D2;--card:#FBF5E7;--ink:#22302A;--muted:#6E6A5E;--line:rgba(192,160,98,.45)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--sand);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8}
+  .wrap{max-width:640px;margin:0 auto;padding:16px 14px 44px}
+  header.hero{background:linear-gradient(160deg,#175342,#0E3B2E 60%,#0A2A21);color:#F6EEDD;border-radius:18px;padding:20px 18px;margin-bottom:14px}
+  header.hero h1{margin:0 0 4px;font-size:19px;line-height:1.5}
+  header.hero p{margin:0;color:#D9C08A;font-size:12.5px}
+  .note{background:#FBF5E7;border:1px dashed var(--gold);border-radius:12px;padding:9px 12px;font-size:11.5px;color:var(--muted);margin:0 0 16px}
+  .note b{color:var(--ink)}
+  h2.sec{font-size:15.5px;color:var(--green);margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+  h2.sec .badge{font-size:10px;font-weight:700;color:#fff;background:var(--gold);border-radius:99px;padding:2px 8px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px;margin:0 0 10px;display:flex;gap:11px;align-items:center}
+  .step .txt{flex:1;min-width:0}
+  .step .t{font-size:13px;font-weight:700;display:flex;align-items:flex-start;gap:5px;line-height:1.6}
+  .step .n{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--green);color:#F6EEDD;font-size:11.5px;font-weight:700;flex:0 0 auto;margin-top:1px}
+  .step .d{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.75}
+  .step svg{width:94px;height:164px;flex:0 0 auto}
+  .step.wide svg{width:136px;height:100px}
+  .short{background:#FBF5E7;border:1px solid var(--gold);border-radius:14px;padding:12px 14px;margin:0 0 12px;text-align:center}
+  .short-l{font-size:11.5px;color:var(--muted);margin-bottom:2px}
+  .short-v{font-size:22px;font-weight:800;color:var(--green);letter-spacing:.4px;margin:2px 0 10px}
+  .short .btn{padding:10px;font-size:13px}
+  .tip{background:#EDF3EF;border:1px solid rgba(14,59,46,.18);border-radius:12px;padding:9px 12px;font-size:12px;margin:10px 0 0}
+  .tip b{color:var(--green)}
+  .foot{margin-top:22px;display:flex;flex-direction:column;gap:9px}
+  .btn{display:block;text-align:center;text-decoration:none;background:var(--green);color:#F6EEDD;border:0;border-radius:12px;padding:12px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}
+  .btn.ghost{background:transparent;color:var(--green);border:1px solid var(--gold)}
+  .muted{color:var(--muted);font-size:11px;text-align:center;margin-top:12px;line-height:1.8}
+  @media (max-width:340px){ .step svg{width:80px;height:140px} .step .t{font-size:12.5px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>«اهدِ قلبي» على شاشتك</h1>
+  <p>خطوتين أو تلاتة، وبعدها بيفتح زي أي تطبيق على موبايلك — وبدون متجر.</p>
+</header>
+
+<div class="short">
+  <div class="short-l">اللينك المختصر — اكتبه أو ابعته لأي حد</div>
+  <div class="short-v" dir="ltr">is.gd/ahdiqalbi</div>
+  <button id="copyShort" class="btn" type="button">انسخ اللينك المختصر</button>
+</div>
+
+<div class="note">
+  <b>الصور دي رسومات توضيحية</b> من هوية التطبيق، مش لقطات من جهاز حقيقي — عشان توريك المكان بالظبط من غير ما نعرض موبايل حد.
+</div>
+
+<div id="now" style="display:none" class="tip"><b>التطبيق جاهز للتثبيت من هنا:</b><button id="installBtn" class="btn" style="margin-top:8px">ثبّت التطبيق دلوقتي</button></div>
+
+<!-- ================= أندرويد ================= -->
+<h2 class="sec">أندرويد — كروم <span class="badge" data-badge="android" style="display:none">جهازك</span></h2>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">١</span> افتح الموقع في كروم</div>
+    <div class="d">اكتب اللينك في شريط العنوان. متفتحهوش من جوه تطبيق تاني زي فيسبوك أو واتساب.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="كروم وفيه عنوان الموقع">
+    <defs><clipPath id="c1"><rect x="10" y="8" width="100" height="194" rx="11"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="14" fill="#1B1B1B"/>
+    <rect x="10" y="8" width="100" height="194" rx="11" fill="#fff"/>
+    <g clip-path="url(#c1)">
+      <rect x="10" y="8" width="100" height="18" fill="#F1F3F4"/>
+      <rect x="16" y="13" width="88" height="9" rx="4.5" fill="#fff"/>
+      <text x="60" y="19.7" font-size="5.6" fill="#5F6368" text-anchor="middle">github.io/ehdini</text>
+      <rect x="18" y="32" width="84" height="11" rx="5.5" fill="#0E3B2E"/>
+      <rect x="24" y="50" width="46" height="6" rx="3" fill="#C0A062"/>
+      <rect x="24" y="64" width="70" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="76" width="60" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="88" width="72" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="106" width="76" height="30" rx="7" fill="#F2E7D2" stroke="#C0A062"/>
+      <rect x="24" y="146" width="76" height="30" rx="7" fill="#FBF5E7" stroke="#E7DCC2"/>
+    </g>
+  </svg>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">٢</span> دوس على الثلاث نقط ⋮ فوق على اليمين</div>
+    <div class="d">هتفتح قائمة كروم. دوّر فيها على «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="قائمة كروم وفيها خيار إضافة إلى الشاشة الرئيسية">
+    <defs><clipPath id="c2"><rect x="10" y="8" width="100" height="194" rx="11"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="14" fill="#1B1B1B"/>
+    <rect x="10" y="8" width="100" height="194" rx="11" fill="#fff"/>
+    <g clip-path="url(#c2)">
+      <rect x="10" y="8" width="100" height="18" fill="#F1F3F4"/>
+      <rect x="16" y="13" width="88" height="9" rx="4.5" fill="#fff"/>
+      <text x="60" y="19.7" font-size="5.6" fill="#5F6368" text-anchor="middle">github.io/ehdini</text>
+      <circle cx="99" cy="17" r="6.5" fill="#0E3B2E"/>
+      <circle cx="99" cy="14.4" r=".95" fill="#fff"/><circle cx="99" cy="17" r=".95" fill="#fff"/><circle cx="99" cy="19.6" r=".95" fill="#fff"/>
+      <rect x="18" y="30" width="88" height="104" rx="8" fill="#fff" stroke="#C0A062" stroke-width="1.2"/>
+      <rect x="26" y="37" width="54" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="26" y="47" width="42" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="22" y="60" width="80" height="17" rx="6" fill="#0E3B2E"/>
+      <text x="62" y="71.6" font-size="5.9" fill="#F6EEDD" text-anchor="middle">إضافة إلى الشاشة الرئيسية</text>
+      <rect x="26" y="85" width="50" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="26" y="95" width="62" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="26" y="105" width="40" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="26" y="115" width="56" height="5" rx="2.5" fill="#E7E2D6"/>
+    </g>
+  </svg>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">٣</span> أكّد: «إضافة»</div>
+    <div class="d">كروم هيسألك تأكيد. دوس «إضافة»، وبعد ثانية هتلاقي أيقونة «اهدِ قلبي» على شاشتك.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="شاشة الهاتف وفيها أيقونة التطبيق">
+    <defs><clipPath id="c3"><rect x="6" y="4" width="108" height="202" rx="14"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="14" fill="#0E3B2E"/>
+    <g clip-path="url(#c3)">
+      <rect x="14" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="42" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="70" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="98" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="14" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="42" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="70" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="98" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="14" y="86" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="42" y="86" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="70" y="86" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="98" y="86" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="20" y="124" width="26" height="26" rx="7" fill="#F2E7D2"/>
+      <rect x="20" y="124" width="26" height="26" rx="7" fill="none" stroke="#C0A062" stroke-width="2.4"/>
+      <path d="M35.5 130.5 a5.6 5.6 0 1 0 0 11.2 a4.4 4.4 0 1 1 0 -11.2" fill="#0E3B2E"/>
+      <circle cx="38.4" cy="133.4" r="1.3" fill="#C0A062"/>
+      <text x="33" y="160" font-size="5.6" fill="#F6EEDD" text-anchor="middle">اهدِ قلبي</text>
+      <rect x="56" y="124" width="26" height="26" rx="7" fill="#2B6B57"/>
+      <rect x="90" y="124" width="26" height="26" rx="7" fill="#2B6B57"/>
+      <rect x="30" y="186" width="60" height="8" rx="4" fill="#F6EEDD" opacity=".85"/>
+    </g>
+  </svg>
+</div>
+
+<div class="tip"><b>لو ظهرلك بانر تحت</b> مكتوب فيه «تثبيت التطبيق» أو «إضافة اهدِ قلبي إلى الشاشة الرئيسية» — دوس عليه وخلاص، مش محتاج القائمة.</div>
+
+<!-- ================= آيفون ================= -->
+<h2 class="sec">آيفون — سفاري <span class="badge" data-badge="ios" style="display:none">جهازك</span></h2>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">١</span> افتح اللينك في سفاري</div>
+    <div class="d">لازم <b>سفاري</b> بالتحديد. كروم على الآيفون مش بيقدر يثبّت تطبيقات على الشاشة الرئيسية.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="سفاري على الآيفون">
+    <defs><clipPath id="i1"><rect x="10" y="8" width="100" height="194" rx="13"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="16" fill="#1B1B1B"/>
+    <rect x="10" y="8" width="100" height="194" rx="13" fill="#fff"/>
+    <g clip-path="url(#i1)">
+      <rect x="10" y="8" width="100" height="20" fill="#F7F7FA"/>
+      <rect x="38" y="16" width="44" height="6" rx="3" fill="#DCDCE1"/>
+      <rect x="18" y="36" width="84" height="11" rx="5.5" fill="#0E3B2E"/>
+      <rect x="24" y="56" width="46" height="6" rx="3" fill="#C0A062"/>
+      <rect x="24" y="70" width="70" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="82" width="58" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="94" width="66" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="10" y="172" width="100" height="30" fill="#F7F7FA"/>
+      <path d="M26 190 l5-6 5 6" stroke="#9A9AA0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M84 184 l5 6 5-6" stroke="#C9C9CF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <rect x="53" y="182" width="14" height="14" rx="3" fill="none" stroke="#9A9AA0" stroke-width="1.3"/>
+      <path d="M60 179 v9 M56.5 182 l3.5-3.5 3.5 3.5" stroke="#9A9AA0" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    </g>
+  </svg>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">٢</span> دوس زرار المشاركة</div>
+    <div class="d">المربع اللي فيه سهم طالع، في شريط سفاري تحت في النص.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="زرار المشاركة في سفاري">
+    <defs><clipPath id="i2"><rect x="10" y="8" width="100" height="194" rx="13"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="16" fill="#1B1B1B"/>
+    <rect x="10" y="8" width="100" height="194" rx="13" fill="#fff"/>
+    <g clip-path="url(#i2)">
+      <rect x="10" y="8" width="100" height="20" fill="#F7F7FA"/>
+      <rect x="38" y="16" width="44" height="6" rx="3" fill="#DCDCE1"/>
+      <rect x="18" y="36" width="84" height="11" rx="5.5" fill="#0E3B2E"/>
+      <rect x="24" y="56" width="46" height="6" rx="3" fill="#C0A062"/>
+      <rect x="24" y="70" width="70" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="24" y="82" width="58" height="5" rx="2.5" fill="#E7E2D6"/>
+      <rect x="10" y="172" width="100" height="30" fill="#F7F7FA"/>
+      <path d="M26 190 l5-6 5 6" stroke="#9A9AA0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M84 184 l5 6 5-6" stroke="#C9C9CF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <circle cx="60" cy="187" r="13" fill="#0E3B2E"/>
+      <rect x="55.5" y="186" width="9" height="8" rx="1.6" fill="none" stroke="#fff" stroke-width="1.4"/>
+      <path d="M60 178 v9 M56.6 181.4 l3.4-3.4 3.4 3.4" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">٣</span> اختار «إضافة إلى الشاشة الرئيسية»</div>
+    <div class="d">انزل في قائمة المشاركة شوية لحد ما تلاقي الخيار ده، دوس عليه.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="قائمة المشاركة وفيها إضافة إلى الشاشة الرئيسية">
+    <defs><clipPath id="i3"><rect x="10" y="8" width="100" height="194" rx="13"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="16" fill="#1B1B1B"/>
+    <rect x="10" y="8" width="100" height="194" rx="13" fill="#EDEDF2"/>
+    <g clip-path="url(#i3)">
+      <rect x="10" y="8" width="100" height="194" rx="13" fill="#EDEDF2"/>
+      <rect x="10" y="74" width="100" height="128" rx="13" fill="#F7F7FA"/>
+      <rect x="14" y="84" width="92" height="8" rx="4" fill="#D9D9DE"/>
+      <rect x="14" y="98" width="92" height="18" rx="7" fill="#fff"/>
+      <rect x="14" y="120" width="92" height="18" rx="7" fill="#0E3B2E"/>
+      <text x="60" y="132.4" font-size="5.9" fill="#F6EEDD" text-anchor="middle">إضافة إلى الشاشة الرئيسية</text>
+      <rect x="14" y="142" width="92" height="18" rx="7" fill="#fff"/>
+      <rect x="14" y="164" width="92" height="18" rx="7" fill="#fff"/>
+      <rect x="14" y="186" width="92" height="14" rx="7" fill="#E2E2E8"/>
+    </g>
+  </svg>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <div class="t"><span class="n">٤</span> دوس «إضافة» فوق</div>
+    <div class="d">الأيقونة هتنزل على الشاشة الرئيسية فورًا.</div>
+  </div>
+  <svg viewBox="0 0 120 210" role="img" aria-label="الأيقونة على شاشة الآيفون">
+    <defs><clipPath id="i4"><rect x="6" y="4" width="108" height="202" rx="16"/></clipPath></defs>
+    <rect x="6" y="4" width="108" height="202" rx="16" fill="#0E3B2E"/>
+    <g clip-path="url(#i4)">
+      <rect x="14" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="42" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="70" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="98" y="18" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="14" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="42" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="70" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="98" y="52" width="18" height="18" rx="5" fill="#2B6B57"/>
+      <rect x="20" y="90" width="26" height="26" rx="7" fill="#F2E7D2"/>
+      <rect x="20" y="90" width="26" height="26" rx="7" fill="none" stroke="#C0A062" stroke-width="2.4"/>
+      <path d="M35.5 96.5 a5.6 5.6 0 1 0 0 11.2 a4.4 4.4 0 1 1 0 -11.2" fill="#0E3B2E"/>
+      <circle cx="38.4" cy="99.4" r="1.3" fill="#C0A062"/>
+      <text x="33" y="126" font-size="5.6" fill="#F6EEDD" text-anchor="middle">اهدِ قلبي</text>
+      <rect x="56" y="90" width="26" height="26" rx="7" fill="#2B6B57"/>
+      <rect x="90" y="90" width="26" height="26" rx="7" fill="#2B6B57"/>
+      <rect x="30" y="186" width="60" height="8" rx="4" fill="#F6EEDD" opacity=".85"/>
+    </g>
+  </svg>
+</div>
+
+<!-- ================= كمبيوتر ================= -->
+<h2 class="sec">كمبيوتر — كروم <span class="badge" data-badge="desktop" style="display:none">جهازك</span></h2>
+
+<div class="step wide">
+  <div class="txt">
+    <div class="t"><span class="n">١</span> دوّر على أيقونة التثبيت في شريط العنوان</div>
+    <div class="d">شكلها شاشة صغيرة فيها سهم نازل، على يمين شريط العنوان جنب النجمة.</div>
+  </div>
+  <svg viewBox="0 0 150 112" role="img" aria-label="شريط عنوان كروم وأيقونة التثبيت">
+    <rect x="4" y="4" width="142" height="104" rx="8" fill="#fff" stroke="#D5D5D5"/>
+    <rect x="4" y="4" width="142" height="13" rx="8" fill="#F1F3F4"/>
+    <rect x="12" y="7" width="34" height="7" rx="3.5" fill="#E1E3E6"/>
+    <rect x="12" y="23" width="126" height="13" rx="6.5" fill="#F1F3F4"/>
+    <rect x="18" y="27" width="78" height="5" rx="2.5" fill="#C9CDD1"/>
+    <circle cx="118" cy="29.5" r="3.6" fill="none" stroke="#B8BCC0" stroke-width="1.1"/>
+    <rect x="124" y="22" width="13" height="15" rx="4" fill="#0E3B2E"/>
+    <rect x="127.5" y="26" width="6" height="4.6" rx="1" fill="none" stroke="#fff" stroke-width="1"/>
+    <path d="M130.5 30.6 v3 M129 32.2 l1.5 1.5 1.5-1.5" stroke="#fff" stroke-width=".9" fill="none" stroke-linecap="round"/>
+    <rect x="12" y="46" width="58" height="7" rx="3.5" fill="#0E3B2E"/>
+    <rect x="12" y="60" width="126" height="38" rx="6" fill="#F2E7D2" stroke="#C0A062"/>
+    <rect x="20" y="68" width="52" height="6" rx="3" fill="#C0A062" opacity=".7"/>
+    <rect x="20" y="80" width="88" height="5" rx="2.5" fill="#E3D6B8"/>
+  </svg>
+</div>
+
+<div class="step wide">
+  <div class="txt">
+    <div class="t"><span class="n">٢</span> دوس «تثبيت»</div>
+    <div class="d">هيظهرلك بوكس صغير فيه اسم التطبيق وأيقونته. دوس «تثبيت» — وهيفتح بعدها في نافذة لوحده زي أي برنامج.</div>
+  </div>
+  <svg viewBox="0 0 150 112" role="img" aria-label="بوكس تثبيت التطبيق">
+    <rect x="4" y="4" width="142" height="104" rx="8" fill="#fff" stroke="#D5D5D5"/>
+    <rect x="4" y="4" width="142" height="13" rx="8" fill="#F1F3F4"/>
+    <rect x="34" y="28" width="82" height="60" rx="9" fill="#FBF5E7" stroke="#C0A062"/>
+    <rect x="40" y="37" width="17" height="17" rx="5" fill="#0E3B2E"/>
+    <path d="M48.5 41.5 v8 M45 45 h7" stroke="#F2E7D2" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="95" y="44" font-size="6.4" fill="#22302A" text-anchor="middle">تثبيت «اهدِ قلبي»</text>
+    <text x="95" y="54" font-size="5.2" fill="#6E6A5E" text-anchor="middle">على الشاشة الرئيسية</text>
+    <rect x="62" y="66" width="30" height="12" rx="6" fill="#0E3B2E"/>
+    <text x="77" y="74.5" font-size="6" fill="#F6EEDD" text-anchor="middle">تثبيت</text>
+    <rect x="98" y="66" width="24" height="12" rx="6" fill="none" stroke="#C0A062"/>
+    <text x="110" y="74.5" font-size="6" fill="#6E6A5E" text-anchor="middle">لأ</text>
+  </svg>
+</div>
+
+<div class="foot">
+  <a class="btn" href="./index.html">افتح التطبيق</a>
+  <a class="btn ghost" href="./index.html#settings">روح للإعدادات</a>
+  <button id="copyShort2" class="btn ghost" type="button">انسخ اللينك المختصر</button>
+</div>
+
+<p class="muted">بعد التثبيت هتلاقي أيقونة «اهدِ قلبي» على شاشتك — بتفتح على طول من غير شريط عنوان، وبتشتغل من غير إنترنت في المواقيت والمصحف.</p>
+
+</div>
+
+<script>
+(function(){
+  var ua = navigator.userAgent;
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(ua);
+  var which = isIOS ? 'ios' : (isAndroid ? 'android' : 'desktop');
+  var b = document.querySelector('[data-badge="' + which + '"]');
+  if (b) b.style.display = '';
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred = e;
+    var n = document.getElementById('now'); if (n) n.style.display = '';
+  });
+  var SHORT = 'https://is.gd/ahdiqalbi';
+  function copyBtn(el){
+    if (!el) return;
+    var label = el.textContent;
+    el.addEventListener('click', function(){
+      function done(){ el.textContent = 'اتنسخ ✓'; setTimeout(function(){ el.textContent = label; }, 1800); }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(SHORT).then(done, done); return; }
+      } catch (e) {}
+      var t = document.createElement('textarea'); t.value = SHORT; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t); done();
+    });
+  }
+  copyBtn(document.getElementById('copyShort'));
+  copyBtn(document.getElementById('copyShort2'));
+  var btn = document.getElementById('installBtn');
+  if (btn) btn.addEventListener('click', function(){
+    if (!deferred) return;
+    deferred.prompt();
+    if (deferred.userChoice) deferred.userChoice.then(function(){ deferred = null; });
+  });
+})();
+</script>
+</body>
+</html>
